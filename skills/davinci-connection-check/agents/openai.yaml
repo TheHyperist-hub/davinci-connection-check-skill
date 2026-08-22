@@ -1,0 +1,3 @@
+interface:
+  display_name: "DaVinci Connection Check"
+  short_description: "DaVinci Resolve Studio 连接检测排障：识别沙箱误报，已验证 21.0.4"
